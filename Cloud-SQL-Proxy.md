@@ -25,8 +25,8 @@ For example:<br/>
 
 ### 3. Run cloud_sql_proxy to establish a new connection to GCP
 
-For example, the following command will establish a proxy connection to the retention-v1 Google Cloud SQL instance
+For example, the following command will establish a proxy connection to a Google Cloud SQL instance
 
-`cloud_sql_proxy -instances=uwit-mci-axdd:us-west1:retention-v1=tcp:5432`
+`cloud_sql_proxy -instances=[project-name]:[region]:[sql-instance-name]=tcp:5432`
 
 This will create a new connection socket listening on localhost:5432. Connect to this socket using the DB client / IDE of your choice (e.g. https://dbeaver.io/).
